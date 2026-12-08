@@ -1,0 +1,45 @@
+{
+  "record": 15021743,
+  "doi": "10.1021/acs.analchem.4c05859",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "files": [
+    {
+      "name": "33.pt",
+      "size": 213565893,
+      "checksum": "md5:5fe62587ca5ca23292aad549d2fae67a",
+      "url": "https://zenodo.org/api/records/15021743/files/33.pt/content"
+    },
+    {
+      "name": "42.pt",
+      "size": 213565893,
+      "checksum": "md5:a5035315da24ef941fec13eed285369d",
+      "url": "https://zenodo.org/api/records/15021743/files/42.pt/content"
+    },
+    {
+      "name": "oct30_RP_unc.pt",
+      "size": 226182577,
+      "checksum": "md5:3f59aa72bebbc6d18643cf629df532a3",
+      "url": "https://zenodo.org/api/records/15021743/files/oct30_RP_unc.pt/content"
+    },
+    {
+      "name": "88.pt",
+      "size": 213565893,
+      "checksum": "md5:f790a666ffe4740eecad5564dbd06367",
+      "url": "https://zenodo.org/api/records/15021743/files/88.pt/content"
+    },
+    {
+      "name": "77.pt",
+      "size": 213565893,
+      "checksum": "md5:9080ac327fa6a7ff7746aa3bef41e64f",
+      "url": "https://zenodo.org/api/records/15021743/files/77.pt/content"
+    },
+    {
+      "name": "99.pt",
+      "size": 213565893,
+      "checksum": "md5:b71c186e07248833535baf76b1c49110",
+      "url": "https://zenodo.org/api/records/15021743/files/99.pt/content"
+    }
+  ]
+}

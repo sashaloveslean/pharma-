@@ -1,0 +1,192 @@
+{
+  "method_id": "0386",
+  "metadata_sha256": "df483b4971c14340674b583a40b5a5928250cb3a3997a2f2e23443a74109af8a",
+  "upstream_method_vector": [
+    "Thermo",
+    "L1",
+    "100",
+    "2.1",
+    "2.2",
+    "30",
+    0.20000000298023224,
+    "1.1025",
+    "RP",
+    "h2o",
+    "meoh",
+    "0.0",
+    "10.0",
+    "17.0",
+    "95.0",
+    "4.0",
+    "50.0",
+    "0.0",
+    "10.0",
+    "2.6",
+    "2.6",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0.1",
+    "%",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0.1",
+    "%",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "0",
+    "",
+    "7.62",
+    "1.51",
+    "1.37",
+    "0.44",
+    "0.38",
+    "0.1",
+    "2.2",
+    "120",
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "full_source_gradient": [
+    {
+      "t [min]": 0.0,
+      "A [%]": 90.0,
+      "B [%]": 10.0,
+      "flow rate [ml/min]": 0.2
+    },
+    {
+      "t [min]": 4.0,
+      "A [%]": 50.0,
+      "B [%]": 50.0,
+      "flow rate [ml/min]": 0.2
+    },
+    {
+      "t [min]": 17.0,
+      "A [%]": 5.0,
+      "B [%]": 95.0,
+      "flow rate [ml/min]": 0.2
+    },
+    {
+      "t [min]": 25.0,
+      "A [%]": 5.0,
+      "B [%]": 95.0,
+      "flow rate [ml/min]": 0.2
+    },
+    {
+      "t [min]": 25.1,
+      "A [%]": 90.0,
+      "B [%]": 10.0,
+      "flow rate [ml/min]": 0.2
+    },
+    {
+      "t [min]": 30.0,
+      "A [%]": 90.0,
+      "B [%]": 10.0,
+      "flow rate [ml/min]": 0.2
+    }
+  ],
+  "encoded_gradient_pairs": [
+    [
+      0.0,
+      10.0
+    ],
+    [
+      17.0,
+      95.0
+    ],
+    [
+      4.0,
+      50.0
+    ],
+    [
+      0.0,
+      10.0
+    ]
+  ],
+  "column_t0_input": 1.1025,
+  "column_t0_provenance": "RepoRT/upstream metadata; not measured on customer instrument",
+  "pH_inputs": [
+    2.6,
+    2.6
+  ],
+  "pH_provenance": "source values preserved, not newly measured",
+  "missing_column_descriptors": "upstream zeros preserved; missingness not resolved",
+  "encoding_policy": "unchanged author dictionary, including nonchronological gradient-point order",
+  "experimental_tr_available": false,
+  "placeholder_label": "NaN, excluded from accuracy metrics",
+  "training_overlap": "0386 present in upstream method dictionary; actual checkpoint training membership not established",
+  "comparison_scope": "same source method; different model feature encodings and training corpora",
+  "catboost_reference": [
+    {
+      "name": "tenofovir",
+      "inchikey": "SGOIRFVFHAKUTI-ZCFIWIBFSA-N",
+      "smiles": "C[C@H](CN1C=NC2=C(N=CN=C21)N)OCP(=O)(O)O",
+      "predicted_tr_min": 7.52480059290854,
+      "identity_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/tenofovir/property/SMILES,InChIKey,MolecularWeight,XLogP,TPSA/JSON"
+    },
+    {
+      "name": "emtricitabine",
+      "inchikey": "XQSPYNMVSIKCOC-NTSWFWBYSA-N",
+      "smiles": "C1[C@H](O[C@H](S1)CO)N2C=C(C(=NC2=O)N)F",
+      "predicted_tr_min": 5.366931576181545,
+      "identity_source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/emtricitabine/property/SMILES,InChIKey,MolecularWeight,XLogP,TPSA/JSON"
+    }
+  ],
+  "catboost_model_sha256": "3b11211a097fb3c6cb9bed53bb36dcc1429fb40f464cefd1afaf151577bcdece"
+}

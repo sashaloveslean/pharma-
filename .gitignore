@@ -18,3 +18,9 @@ models/public_retention/
 data/lab/
 data/processed/lss_research/
 data/processed/lss_identity_audited/
+
+# Downloaded Graphormer-RT research weights (provenance in reports)
+models/graphormer_rt/*.pt
+
+# Isolated Graphormer CPU environment
+.venv-graphormer/

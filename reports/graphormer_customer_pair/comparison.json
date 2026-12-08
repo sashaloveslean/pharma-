@@ -1,0 +1,29 @@
+{
+  "method": "report:0386",
+  "predictions": [
+    {
+      "name": "tenofovir",
+      "inchikey": "SGOIRFVFHAKUTI-ZCFIWIBFSA-N",
+      "catboost_tr_min": 7.52480059290854,
+      "graphormer_tr_min": 1.962270587682724,
+      "graphormer_raw_STD_min": 3.614292945712805,
+      "experimental_tr_min": null
+    },
+    {
+      "name": "emtricitabine",
+      "inchikey": "XQSPYNMVSIKCOC-NTSWFWBYSA-N",
+      "catboost_tr_min": 5.366931576181545,
+      "graphormer_tr_min": 2.612203359603882,
+      "graphormer_raw_STD_min": 3.7818518467247486,
+      "experimental_tr_min": null
+    }
+  ],
+  "elution_order_disagrees": true,
+  "graphormer_gap_min": 0.6499327719211578,
+  "catboost_gap_min": 2.1578690167269947,
+  "accuracy_evaluable": false,
+  "Rs": null,
+  "graphormer_checkpoint_sha256": "ec968f240e4632f9284802ef1ab206f3f20a285421232bce119c4c42df3fb5e4",
+  "production_updated": false,
+  "confidence_intervals_calibrated": false
+}

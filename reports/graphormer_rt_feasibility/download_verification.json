@@ -1,0 +1,7 @@
+{
+  "file": "models/graphormer_rt/oct30_RP_unc.pt",
+  "size": 226182577,
+  "md5_verified": true,
+  "sha256": "ec968f240e4632f9284802ef1ab206f3f20a285421232bce119c4c42df3fb5e4",
+  "checkpoint_loaded": false
+}

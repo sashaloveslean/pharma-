@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "wall_seconds": 6.658744707936421,
+  "rows_requested": 4,
+  "scope": "author sample smoke test; training overlap unknown; not accuracy validation",
+  "device": "cpu",
+  "production_updated": false
+}

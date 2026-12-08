@@ -1,0 +1,41 @@
+{
+  "upstream_commit": "e258cb149bc47646d9701fd66240cf6f13ae5b32",
+  "repository": "https://github.com/HopkinsLaboratory/Graphormer-RT",
+  "weights_record": "https://zenodo.org/records/15021743",
+  "runtime": {
+    "architecture": "arm64",
+    "python": "3.14.0",
+    "packages": {
+      "torch": false,
+      "dgl": false,
+      "torch_geometric": false,
+      "fairseq": false
+    }
+  },
+  "probes": {
+    "train": {
+      "feature_count": 90,
+      "salt_5_vs_10_identical": true,
+      "pH_3_vs_4_identical": false,
+      "salt_present_vs_absent_identical": false,
+      "all_finite": true
+    },
+    "evaluation": {
+      "feature_count": 90,
+      "salt_5_vs_10_identical": true,
+      "pH_3_vs_4_identical": false,
+      "salt_present_vs_absent_identical": false,
+      "all_finite": true
+    }
+  },
+  "neural_inference_executed": false,
+  "production_updated": false,
+  "limitations": [
+    "Author evaluation calls CUDA directly; local ARM Python 3.14 environment is not the documented Linux CUDA Python 3.9 setup.",
+    "RepoRT training overlap must be checked before reporting validation metrics.",
+    "The released method encoder binarizes additive amounts. Concentration optimization is not supported by this encoding.",
+    "Gradient encoded by four points; custom full programs need explicit mapping and validation.",
+    "Missing column selectivity parameters/t0 require documented handling, not invented measurements.",
+    "Model uncertainty output is not automatically a calibrated confidence interval."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "predictions": [
+    {
+      "name": "tenofovir",
+      "original_min": 1.962270587682724,
+      "rebuilt_min": 1.4155134558677673,
+      "shift_min": -0.5467571318149567
+    },
+    {
+      "name": "emtricitabine",
+      "original_min": 2.612203359603882,
+      "rebuilt_min": 2.3526083678007126,
+      "shift_min": -0.25959499180316925
+    }
+  ],
+  "original_TFV_minus_FTC_min": -0.6499327719211578,
+  "rebuilt_TFV_minus_FTC_min": -0.9370949119329453,
+  "order_sign_changed": false,
+  "only_gradient_changed": true,
+  "original_predictions_reproduced": true,
+  "production_updated": false,
+  "accuracy_evaluable": false
+}

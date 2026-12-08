@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "wall_seconds": 16.616487207938917,
+  "rows_requested": 410,
+  "scope": "unlabelled research prediction; no accuracy metrics",
+  "device": "cpu",
+  "production_updated": false
+}

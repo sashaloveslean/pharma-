@@ -1,0 +1,27 @@
+{
+  "methods": {
+    "0029": {
+      "n": 47,
+      "mcmrt_molecule_overlap": 0,
+      "catboost_min_mae": 4.822086314242133,
+      "graphormer_stored_min_mae": 1.4363940258102217,
+      "graphormer_chronological_min_mae": 4.166983004199696
+    },
+    "0275": {
+      "n": 75,
+      "mcmrt_molecule_overlap": 14,
+      "catboost_min_mae": 2.350857205954852,
+      "graphormer_stored_min_mae": 0.8898106132822581,
+      "graphormer_chronological_min_mae": 0.8898106132822581
+    },
+    "0386": {
+      "n": 83,
+      "mcmrt_molecule_overlap": 10,
+      "catboost_min_mae": 2.8362671640989903,
+      "graphormer_stored_min_mae": 0.61225179295942,
+      "graphormer_chronological_min_mae": 0.7255694514355027
+    }
+  },
+  "scope": "diagnostic; Graphormer checkpoint training membership unknown",
+  "production_updated": false
+}
